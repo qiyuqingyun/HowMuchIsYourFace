@@ -1,0 +1,6 @@
+name: astrbot_plugin_HowMuchIsYourFace # 插件唯一识别名，以 astrbot_plugin_ 前缀开头
+display_name: 头像值多少 # 用于展示的名字，可以是方便人类阅读的名字（需要版本 >= v4.5.0，低版本不会报错，请放心填写）
+desc: 头像值多少钱？让 AstrBot 来给你估个价！ 本插件基于玄学算法（和一点点AI魔法），为群友的头像进行“专业”估值——可能是百万像素富翁，也可能是表情包难民。纯属娱乐，切勿当真！快@机器人看看你的头像值几个亿吧～ 💰📸 # 插件简短描述
+version: v1.1 # 插件版本号。格式：v1.1.1 或者 v1.1
+author: qiyuqingyun # 作者
+repo: https://github.com/qiyuqingyun/HowMuchIsYourFace # 插件的仓库地址

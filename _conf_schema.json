@@ -1,0 +1,65 @@
+{
+    "valuation_comments": {
+        "description": "头像估值的专家点评库",
+        "type": "list",
+        "hint": "每行一条点评，机器人会随机抽取一条发送。",
+        "default": [
+            "这头像散发着一股像素级的贫穷气息... 💸",
+            "天呐！这简直是艺术品，建议送去卢浮宫。 🖼️",
+            "鉴定完毕：这是一张充满故事（和表情包） of 脸。 🤔",
+            "价值连城！建议立刻打印出来当传家宝。 💎",
+            "这头像... 只能说，很有精神！ 🫡",
+            "虽然不贵，但胜在气质独特。 🌟",
+            "这难道就是传说中的‘百万像素富翁’？ 💰",
+            "这头像一看就是大富大贵之相，起码值五毛钱！ 🪙",
+            "鉴定师看了一眼，表示想把它当成手机壁纸。 📱",
+            "这种风格的头像，在表情包界可是硬通货。 📈"
+        ]
+    },
+    "welcome_msg": {
+        "description": "新成员入群时的欢迎语前缀",
+        "type": "string",
+        "hint": "例如：欢迎新大佬入群",
+        "default": "欢迎新大佬入群"
+    },
+    "leave_msg": {
+        "description": "成员退群时的告别语前缀",
+        "type": "string",
+        "hint": "例如：一位群友悄悄离开了",
+        "default": "一位群友悄悄离开了"
+    },
+    "use_ai": {
+        "description": "是否启用 AI 视觉评价",
+        "type": "bool",
+        "default": false,
+        "hint": "开启后将使用大模型对头像进行评价。请确保模型支持视觉能力（Vision）。"
+    },
+    "ai_config": {
+        "description": "AI 模型配置",
+        "type": "object",
+        "items": {
+            "api_key": {
+                "description": "OpenAI API Key",
+                "type": "string",
+                "default": ""
+            },
+            "base_url": {
+                "description": "API Base URL",
+                "type": "string",
+                "default": "https://api.openai.com/v1"
+            },
+            "model": {
+                "description": "模型名称",
+                "type": "string",
+                "default": "gpt-4o-mini",
+                "hint": "推荐使用支持 Vision 的模型，如 gpt-4o-mini, claude-3-5-sonnet 等"
+            },
+            "prompt": {
+                "description": "AI 提示词",
+                "type": "string",
+                "default": "你是一位毒舌又幽默的头像鉴定师。请根据这张头像图片，给出一句简短（20字以内）的估值理由或点评。要求：语气夸张、有趣，可以包含 Emoji。",
+                "hint": "告诉 AI 如何评价头像"
+            }
+        }
+    }
+}
